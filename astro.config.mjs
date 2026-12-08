@@ -6,6 +6,6 @@ import { defineConfig } from 'astro/config';
 // - base: '/<nombre-del-repo>/'. Si el repo se llama <tu-usuario>.github.io, usa base: '/'.
 // https://docs.astro.build/en/guides/deploy/github/
 export default defineConfig({
-  site: 'https://tu-usuario.github.io',
+  site: 'https://cliffbuth.github.io',
   base: '/portafolio/',
 });
