@@ -1,17 +1,18 @@
 // Datos generales del sitio. Cambia estos valores por los tuyos.
 export const sitio = {
-  nombre: 'Tu Nombre',
-  iniciales: 'TN',
+  nombre: 'Dilan Escobar',
+  nombreCompleto: 'Dilan René Escobar Rodríguez',
+  iniciales: 'DE',
   rol: 'Desarrollador web',
-  ubicacion: 'Tu ciudad, País',
-  email: 'hola@tudominio.com',
+  // Deja vacío ('') para no mostrarla.
+  ubicacion: '',
+  email: 'cliffbuth@gmail.com',
   disponible: true,
   descripcion:
     'Desarrollo sitios web para empresas y sistemas a la medida: rápidos, claros y hechos para resolver problemas reales de negocio.',
   redes: [
-    { nombre: 'GitHub', url: 'https://github.com/' },
-    { nombre: 'LinkedIn', url: 'https://www.linkedin.com/' },
-    { nombre: 'WhatsApp', url: 'https://wa.me/' },
+    { nombre: 'Instagram', url: 'https://www.instagram.com/_drer_/' },
+    { nombre: 'GitHub', url: 'https://github.com/cliffbuth' },
   ],
 };
 

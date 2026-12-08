@@ -24,9 +24,15 @@ import { sitio } from '../config';
         <a class="boton" href="#contacto">Cotizar un proyecto <span aria-hidden="true">↗</span></a>
       </div>
       <p class="hero__meta etiqueta">
-        <span>{sitio.rol}</span>
-        <span aria-hidden="true">/</span>
-        <span>{sitio.ubicacion}</span>
+        <span>{sitio.nombreCompleto}</span>
+        {
+          sitio.ubicacion && (
+            <>
+              <span aria-hidden="true">/</span>
+              <span>{sitio.ubicacion}</span>
+            </>
+          )
+        }
       </p>
     </div>
 
